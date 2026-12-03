@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple">#820AD1</color>
+    <color name="purple_dark">#5B0794</color>
+    <color name="bg">#F5F3F7</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text">#1F1A24</color>
+    <color name="muted">#6E6675</color>
+    <color name="danger">#C62828</color>
+    <color name="positive">#2E7D32</color>
+    <color name="divider">#E6E1EA</color>
+</resources>
